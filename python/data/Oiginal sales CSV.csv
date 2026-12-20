@@ -1,0 +1,42 @@
+Order_ID,Order_Date,Customer_Name,City,Category,Quantity,Sales,Profit
+ORD-1001,01-09-2026,Anita,Mumbai,Electronics,2,1200,150
+ORD-1002,2026/09/02,Rahul,mumbai,Furniture,1,2500,300
+ORD-1003,03-09-2026,Priya, Mumbai ,Office Supplies,5,500,80
+ORD-1004,04-09-2026,,Pune,Electronics,1,1800,200
+ORD-1005,05-09-2026,Suresh,PUNE,Furniture,2,3200,450
+ORD-1006,06-09-2026,Meena,Navi Mumbai,Office Supplies,10,1000,120
+ORD-1007,07-09-2026,Arun,Thane,Electronics,3,2100,250
+ORD-1008,08-09-2026,Kiran,thane,Furniture,1,2800,350
+ORD-1009,09-09-2026,Divya,Mumbai,Electronics,2,1500,180
+ORD-1010,10-09-2026,Vijay,Nashik,Office Supplies,4,800,90
+ORD-1011,11-09-2026,Anita,Mumbai,Electronics,2,1200,150
+ORD-1012,12-09-2026,Ravi,Pune,Furniture,-1,3000,400
+ORD-1013,13-09-2026,Neha,Navi Mumbai,Office Supplies,6,600,70
+ORD-1014,14-09-2026,Amit,Mumbai,Electronics,1,"1,900",220
+ORD-1015,15-09-2026,Pooja,Mumbai,Furniture,2,3500,500
+ORD-1016,16-09-2026,Raj,Pune,Office Supplies,3,450,60
+ORD-1017,17-09-2026,Sneha,Navi Mumbai,Electronics,2,2200,300
+ORD-1018,18-09-2026,Manoj,Mumbai,Furniture,1,2700,320
+ORD-1019,19-09-2026,Asha,Mumbai,Office Supplies,8,900,100
+ORD-1020,20-09-2026,Deepak,Pune,Electronics,2,1600,190
+ORD-1021,21-09-2026,Rina,Mumbai,Electronics,3,2300,280
+ORD-1022,22-09-2026,Kunal,Pune,Furniture,2,3100,420
+ORD-1023,23-09-2026,Tina,Nashik,Office Supplies,5,700,75
+ORD-1024,24-09-2026,Sameer,Mumbai,Electronics,1,1750,210
+ORD-1025,25-09-2026,Leena,Mumbai,Furniture,2,2900,360
+ORD-1026,26-09-2026,Varun,Pune,Office Supplies,4,550,65
+ORD-1027,27-09-2026,Anita,mumbai,Electronics,2,1250,155
+ORD-1028,28-09-2026,Rohit,Navi Mumbai,Furniture,1,2600,310
+ORD-1029,29-09-2026,Maya,Mumbai,Office Supplies,7,850,95
+ORD-1030,30-09-2026,Ajay,Thane,Electronics,2,2000,240
+ORD-1031,01-10-2026,Nisha,Mumbai,Furniture,1,2750,330
+ORD-1032,02-10-2026,Ramesh,Pune,Office Supplies,6,650,70
+ORD-1033,03-10-2026,Isha,Mumbai,Electronics,2,1900,230
+ORD-1034,04-10-2026,Gopal,Navi Mumbai,Furniture,2,3300,440
+ORD-1035,05-10-2026,Sara,Mumbai,Office Supplies,3,480,55
+ORD-1036,06-10-2026,Nitin,Pune,Electronics,1,1700,200
+ORD-1037,07-10-2026,Pallavi,Mumbai,Furniture,2,3050,410
+ORD-1038,08-10-2026,Rakesh,Thane,Office Supplies,5,750,85
+ORD-1039,09-10-2026,Komal,Mumbai,Electronics,2,1850,215
+ORD-1040,10-10-2026,Sanjay,Pune,Furniture,1,2950,370
+ORD-1008,08-09-2026,Kiran,thane,Furniture,1,2800,350
